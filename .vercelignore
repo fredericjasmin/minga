@@ -1,0 +1,6 @@
+target
+contracts
+scripts
+**/node_modules
+frontend/dist
+packages/minga/dist

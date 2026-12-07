@@ -11,3 +11,5 @@ dist
 .env.local
 .vercel
 test_snapshots
+
+.vercel
