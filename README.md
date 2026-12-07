@@ -2,7 +2,7 @@
 
 Crowdfunding "todo o nada" para proyectos de barrio, con USDC en Stellar Testnet.
 
-- **App:** _(enlace del frontend)_
+- **App:** https://minga-beta.vercel.app (la página de transparencia está en https://minga-beta.vercel.app/#/transparencia)
 - **Contrato Minga:** [`CDWJQKIRVTMGSK7ITU5KJB63Q3VLLZFM6QMSR3K46ZY2U5NTHBIYUOI5`](https://stellar.expert/explorer/testnet/contract/CDWJQKIRVTMGSK7ITU5KJB63Q3VLLZFM6QMSR3K46ZY2U5NTHBIYUOI5)
 - **Token MINGA:** [`CA2RVBQKYNPP5OMIDEWL3B44QPINRQS3DSVSKVXNAPHMGGTXLIA6WU4V`](https://stellar.expert/explorer/testnet/contract/CA2RVBQKYNPP5OMIDEWL3B44QPINRQS3DSVSKVXNAPHMGGTXLIA6WU4V)
 - **USDC de Testnet (SAC):** [`CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA`](https://stellar.expert/explorer/testnet/contract/CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA)
